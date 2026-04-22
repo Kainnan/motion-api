@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Secrets — keep .env LOCAL ONLY; commit .env.example as the template
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Model checkpoints (download on first run — too large for git)
+models/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Local test data
+sprites.zip
+*.zip
+!examples/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Claude
+.claude/settings.local.json
+
+# Runtime artifacts
+/tmp/motion-api-uploads/
+*.log
